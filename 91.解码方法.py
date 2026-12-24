@@ -11,9 +11,6 @@ class Solution:
 
         ans = [1] + [0] * (n)
 
-        if s[0] == "0":
-            return 0
-
         for i in range(1, n + 1):
             # 按照当前位置解码
             if s[i - 1] != "0":
